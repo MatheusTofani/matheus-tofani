@@ -1,34 +1,34 @@
 export const skills = [
     {
-        href: "90%",
+        href: "98%",
         name: "Next.Js",
     },
     {
-        href: "90%",
+        href: "99%",
         name: "React.Js",
     },
     {
-        href: "90%",
+        href: "100%",
         name: "JavaScript",
     },
     {
-        href: "90%",
+        href: "89%",
         name: "TypeScript",
     },
     {
-        href: "90%",
+        href: "92%",
         name: "Styled-Components",
     },
     {
-        href: "90%",
+        href: "95%",
         name: "Tailwind CSS",
     },
     {
-        href: "100%",
+        href: "87%",
         name: "PostgresSQL",
     },
     {
-        href: "20%",
+        href: "85%",
         name: "Docker",
     },
 ]

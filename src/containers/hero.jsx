@@ -29,11 +29,12 @@ const Hero = () => {
           </div>
 
           <div className="flex gap-5 items-center mt-6 max-md:flex-col">
-            <Link  href="/api" >
-              <button className="cursor-pointer w-[180px] relative px-6 py-3 rounded-xl text-white font-semibold backdrop-blur-md bg-[linear-gradient(135deg,#9840E2_0%,#D6A0EB_100%)] bg-opacity-80 border border-white/20 shadow-[0_4px_30px_rgba(0,0,0,0.2)] transition-all duration-300 hover:scale-105 hover:shadow-[0_8px_40px_rgba(152,64,226,0.6)]">
+            <a href="/MatheusTofani_FrontEnd.pdf"
+  download>
+              <button  className="cursor-pointer w-[180px] relative px-6 py-3 rounded-xl text-white font-semibold backdrop-blur-md bg-[linear-gradient(135deg,#9840E2_0%,#D6A0EB_100%)] bg-opacity-80 border border-white/20 shadow-[0_4px_30px_rgba(0,0,0,0.2)] transition-all duration-300 hover:scale-105 hover:shadow-[0_8px_40px_rgba(152,64,226,0.6)]">
                 Baixar CV
               </button>
-            </Link>
+            </a>
 
             <ul className="flex gap-5 mt-3 max-md:justify-center">
               {redes.map((item, index) => (
