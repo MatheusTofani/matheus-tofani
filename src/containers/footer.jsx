@@ -1,59 +1,68 @@
 import Container from "@/components/container";
-import Wave from "@/components/wave";
+import Logo from "@/components/logo";
 import { navs } from "@/data/nav";
 import { redes } from "@/data/redes";
+import Link from "next/link";
 
-const Footer = () => {
-  return (
-    <footer className="relative bg-[#9840E2] pt-[150px] pb-[50px] sm:pt-[200px] sm:pb-[80px] z-[1]">
-      {/* Onda */}
-      <Wave className="top-0 rotate-180" />
+export default function Footer() {
+    return (
+        <footer id="contato" className="scroll-mt-24 bg-[#151515] text-[#f2f2f3]">
+            <Container className="px-4 py-14 md:px-0">
+                <div className="grid grid-cols-[1.2fr_0.8fr_0.8fr] gap-10 border-b border-white/10 pb-10 max-md:grid-cols-1">
+                    <div>
+                        <Logo className="h-12 fill-[#f2f2f3]" />
+                        <p className="mt-5 max-w-[420px] leading-7 text-white/65">
+                            Criação de sites profissionais, hospedagem configurada e suporte inicial para seu projeto começar com segurança.
+                        </p>
+                        <a
+                            href="https://wa.me/5531991580240"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            className="mt-7 inline-flex rounded-xl bg-[linear-gradient(135deg,#9840E2_0%,#D6A0EB_100%)] px-6 py-3 font-semibold text-white shadow-[0_10px_35px_rgba(152,64,226,0.35)] transition duration-300 hover:-translate-y-1"
+                        >
+                            Falar pelo WhatsApp
+                        </a>
+                    </div>
 
-      <Container className="flex flex-col lg:flex-row items-center lg:items-start justify-between text-[#f2f2f3] relative z-10 gap-10 lg:gap-0">
-        {/* Logo */}
-        <img className="h-[80px] sm:h-[100px]" src="/logo/simbolo.png" alt="Logo" />
+                    <div>
+                        <h3 className="text-lg font-bold">Navegação</h3>
+                        <nav className="mt-5 flex flex-col gap-3">
+                            {navs.map((nav) => (
+                                <Link
+                                    key={nav.href}
+                                    href={nav.href}
+                                    className="text-white/65 transition duration-200 hover:text-[#D6A0EB]"
+                                >
+                                    {nav.name}
+                                </Link>
+                            ))}
+                        </nav>
+                    </div>
 
-        {/* Navegação e Redes */}
-        <div className="flex flex-col lg:flex-row gap-10 lg:gap-20 w-full lg:w-auto">
-          {/* Navegação */}
-          <div className="text-center lg:text-left">
-            <p className="text-[32px] sm:text-[40px] font-bold mb-4">Navegação</p>
-            <ul className="flex flex-col gap-2 sm:gap-3 text-[16px] sm:text-[20px]">
-              {navs.map((item, index) => (
-                <li key={index}>
-                  <a
-                    href={item.href}
-                    className="hover:opacity-70 cursor-pointer transition-opacity duration-300"
-                  >
-                    {item.name}
-                  </a>
-                </li>
-              ))}
-            </ul>
-          </div>
+                    <div>
+                        <h3 className="text-lg font-bold">Redes</h3>
+                        <div className="mt-5 flex gap-4">
+                            {redes.map((rede) => (
+                                <a
+                                    key={rede.href}
+                                    href={rede.href}
+                                    target="_blank"
+                                    rel="noopener noreferrer"
+                                    className="flex h-11 w-11 items-center justify-center rounded-xl border border-white/10 bg-white/[0.04] text-2xl text-[#D6A0EB] transition duration-300 hover:-translate-y-1 hover:border-[#D6A0EB]/60 hover:bg-white/[0.08]"
+                                >
+                                    {rede.icon}
+                                </a>
+                            ))}
+                        </div>
+                        <p className="mt-5 text-white/65">Matheus Tófani</p>
+                    </div>
+                </div>
 
-          {/* Redes */}
-          <div className="text-center lg:text-left">
-            <p className="text-[32px] sm:text-[40px] font-bold mb-4">Redes</p>
-            <ul className="flex gap-4 sm:gap-5 justify-center lg:justify-start">
-              {redes.map((item, index) => (
-                <li key={index}>
-                  <a
-                    href={item.href}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="inline-block text-white text-[24px] sm:text-[30px] cursor-pointer transform transition-transform duration-300 hover:-translate-y-2"
-                  >
-                    {item.icon}
-                  </a>
-                </li>
-              ))}
-            </ul>
-          </div>
-        </div>
-      </Container>
-    </footer>
-  );
-};
-
-export default Footer;
+                <div className="flex items-center justify-between gap-4 pt-7 text-sm text-white/45 max-md:flex-col max-md:text-center">
+                    <p>© 2026 Matheus Tófani. Todos os direitos reservados.</p>
+                    <p>Sites profissionais para negócios que querem crescer.</p>
+                </div>
+            </Container>
+        </footer>
+    );
+}

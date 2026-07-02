@@ -1,20 +1,20 @@
-
-import AboutMe from "@/containers/aboutMe";
-import Experience from "@/containers/experience";
-import Footer from "@/containers/footer";
 import Header from "@/containers/header";
 import Hero from "@/containers/hero";
-import Projects from "@/containers/projects";
+import ComoTrabalho from "@/containers/como-trabalho";
+import Footer from "@/containers/footer";
+import Ramos from "@/containers/ramos";
+import Servicos from "@/containers/servicos";
+
 
 export default function Home() {
   return (
     <main className="overflow-x-hidden ">
       <Header />
       <Hero />
-    <AboutMe />
-    <Experience />
-    <Projects />
-    <Footer />
+      <Ramos />
+      <Servicos />
+      <ComoTrabalho />
+      <Footer />
     </main>
   );
 }

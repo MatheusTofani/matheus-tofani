@@ -8,7 +8,7 @@ import { Typewriter } from "react-simple-typewriter";
 
 const Hero = () => {
   return (
-    <section className="mt-[60px] w-full relative overflow-hidden md:overflow-visible">
+    <section id="inicio" className="mt-[60px] w-full h-[80vh]  overflow-hidden md:overflow-visible relative">
       <Container className=" w-full flex justify-between py-[200px] relative z-[2] max-md:flex-col max-md:items-center max-md:text-center max-md:gap-10  px-4 md:px-0">
         {/* Texto e botões */}
         <div className="max-md:flex max-md:flex-col max-md:items-center">
@@ -18,11 +18,11 @@ const Hero = () => {
 
           <div className="text-[70px] font-bold leading-tight max-md:text-[40px] max-md:mt-2 h-[100px] flex items-center justify-center md:h-auto md:block">
             <Typewriter
-              words={['Web Designer', 'Front-end Developer', 'React Developer']}
+              words={['Crie seu site profissional', 'Desenvolvedor Full Stack', 'Crie sua landing page']}
               loop
               cursor
               cursorStyle="|"
-              typeSpeed={100}
+              typeSpeed={50}
               deleteSpeed={50}
               delaySpeed={2000}
             />
@@ -61,7 +61,7 @@ const Hero = () => {
         />
       </Container>
 
-      <Wave className="md:bottom-[-140px] bottom-0 z-[-10]" />
+      <Wave className=" bottom-0 z-[-10]" />
     </section>
   );
 };
